@@ -1,0 +1,47 @@
+<%- include('../partials/head') %>
+<%- include('../partials/navbar') %>
+<main class="container py-4">
+  <h2 class="mb-4">Friends</h2>
+  
+  <div class="row g-4">
+    <!-- Add Friend Section -->
+    <div class="col-lg-4">
+      <div class="card glass-card p-4">
+        <h5 class="mb-3">➕ Add Friend</h5>
+        <form id="friendRequestForm" class="vstack gap-2" method="post" action="/api/friends/request">
+          <input id="friendEmailInput" class="form-control" name="email" type="email" placeholder="friend@email.com" required />
+          <button class="btn btn-primary w-100" type="submit">Send Request</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Received Requests Section -->
+    <div class="col-lg-4">
+      <div class="card glass-card p-4">
+        <h5 class="mb-3">📬 Received Requests</h5>
+        <div id="receivedRequestsList" class="vstack gap-2"></div>
+      </div>
+    </div>
+
+    <!-- Sent Requests Section -->
+    <div class="col-lg-4">
+      <div class="card glass-card p-4">
+        <h5 class="mb-3">📤 Sent Requests</h5>
+        <div id="sentRequestsList" class="vstack gap-2"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Friends Section -->
+  <div class="row g-4 mt-2">
+    <div class="col-12">
+      <div class="card glass-card p-4">
+        <h5 class="mb-3">👥 My Friends</h5>
+        <div id="friendsList" class="vstack gap-2"></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script src="/static/js/friends.js" defer></script>
+<%- include('../partials/footer') %>

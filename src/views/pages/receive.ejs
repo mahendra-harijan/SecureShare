@@ -1,0 +1,32 @@
+<%- include('../partials/head') %>
+<%- include('../partials/navbar') %>
+<main class="container py-4">
+  <h2 class="mb-3">Receive File</h2>
+  <div class="row g-4">
+    <div class="col-lg-6">
+      <div class="card glass-card p-4">
+        <form id="receiveForm" class="vstack gap-3">
+          <input class="form-control" id="codeInput" placeholder="Enter transfer code" required />
+          <button class="btn btn-primary" type="submit">Connect</button>
+        </form>
+        <div class="d-flex gap-2 mt-3">
+          <button class="btn btn-outline-light btn-sm" id="scanQrBtn" type="button">Scan QR Code</button>
+          <button class="btn btn-outline-danger btn-sm d-none" id="stopScanQrBtn" type="button">Stop Scan</button>
+        </div>
+        <video id="qrVideoPreview" class="w-100 rounded border mt-2 d-none" autoplay playsinline muted></video>
+        <div id="receiverFileMeta" class="small mt-3 text-secondary"></div>
+      </div>
+    </div>
+    <div class="col-lg-6">
+      <div class="card glass-card p-4">
+        <h5>Receive Status</h5>
+        <p id="receiverStatus" class="text-secondary">Enter a code to connect</p>
+        <div class="progress mb-2">
+          <div class="progress-bar" id="receiveProgress" role="progressbar" style="width: 0%">0%</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+<script src="/static/js/receive.js" defer></script>
+<%- include('../partials/footer') %>

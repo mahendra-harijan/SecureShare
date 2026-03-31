@@ -1,0 +1,188 @@
+<nav class="navbar navbar-expand-lg navbar-dark py-3 mb-4" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); box-shadow: 0 4px 20px rgba(102, 126, 234, 0.3);">
+  <div class="container">
+    <!-- Attractive brand with icon -->
+    <a class="navbar-brand fw-bold fs-3 d-flex align-items-center" href="/">
+      <div class="me-2 bg-white rounded-circle d-flex align-items-center justify-content-center" style="width: 35px; height: 35px; background: rgba(255,255,255,0.2); backdrop-filter: blur(4px);">
+        <i class="bi bi-shield-fill-check" style="color: white; font-size: 1.2rem;"></i>
+      </div>
+      <span style="background: linear-gradient(135deg, #fff 0%, #e0e7ff 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; font-weight: 700;">SecureShare</span>
+    </a>
+
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#nav" 
+            style="background: rgba(255,255,255,0.2); backdrop-filter: blur(4px);">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <!-- Navigation with attractive hover effects -->
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-2">
+        <li class="nav-item">
+          <a class="nav-link px-3 d-flex align-items-center gap-2 rounded-pill" href="/dashboard" 
+             style="color: rgba(255,255,255,0.9); font-weight: 500; transition: all 0.3s;">
+            <i class="bi bi-grid-3x3-gap-fill" style="font-size: 1rem;"></i>
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link px-3 d-flex align-items-center gap-2 rounded-pill" href="/send" 
+             style="color: rgba(255,255,255,0.9); font-weight: 500; transition: all 0.3s;">
+            <i class="bi bi-cloud-arrow-up" style="font-size: 1rem;"></i>
+            <span>Send</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link px-3 d-flex align-items-center gap-2 rounded-pill" href="/receive" 
+             style="color: rgba(255,255,255,0.9); font-weight: 500; transition: all 0.3s;">
+            <i class="bi bi-cloud-arrow-down" style="font-size: 1rem;"></i>
+            <span>Receive</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link px-3 d-flex align-items-center gap-2 rounded-pill" href="/friends" 
+             style="color: rgba(255,255,255,0.9); font-weight: 500; transition: all 0.3s;">
+            <i class="bi bi-people" style="font-size: 1rem;"></i>
+            <span>Friends</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link px-3 d-flex align-items-center gap-2 rounded-pill" href="/rooms" 
+             style="color: rgba(255,255,255,0.9); font-weight: 500; transition: all 0.3s;">
+            <i class="bi bi-chat-dots" style="font-size: 1rem;"></i>
+            <span>Rooms</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link px-3 d-flex align-items-center gap-2 rounded-pill" href="/history" 
+             style="color: rgba(255,255,255,0.9); font-weight: 500; transition: all 0.3s;">
+            <i class="bi bi-clock-history" style="font-size: 1rem;"></i>
+            <span>History</span>
+          </a>
+        </li>
+      </ul>
+
+      <!-- Attractive auth buttons with glass effect -->
+      <div class="d-flex gap-3 align-items-center">
+        <a class="btn rounded-pill px-4 d-flex align-items-center gap-2" href="/login" 
+           style="background: rgba(255,255,255,0.1); backdrop-filter: blur(4px); border: 1px solid rgba(255,255,255,0.2); color: white; font-weight: 500; transition: all 0.3s;">
+          <i class="bi bi-box-arrow-in-right"></i>
+          <span>Login</span>
+        </a>
+        
+        <a class="btn rounded-pill px-4 d-flex align-items-center gap-2" href="/register" 
+           style="background: white; border: none; color: #667eea; font-weight: 600; box-shadow: 0 10px 20px -5px rgba(0,0,0,0.2); transition: all 0.3s;">
+          <i class="bi bi-person-plus"></i>
+          <span>Sign Up</span>
+          <i class="bi bi-arrow-right" style="font-size: 0.9rem;"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Add these styles for attractive effects -->
+<style>
+  /* Attractive hover effects for nav links */
+  .navbar-nav .nav-link {
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .navbar-nav .nav-link::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+    z-index: 0;
+  }
+  
+  .navbar-nav .nav-link:hover::before {
+    width: 200px;
+    height: 200px;
+  }
+  
+  .navbar-nav .nav-link i,
+  .navbar-nav .nav-link span {
+    position: relative;
+    z-index: 1;
+  }
+  
+  .navbar-nav .nav-link:hover {
+    color: white !important;
+    transform: translateY(-2px);
+  }
+  
+  .navbar-nav .nav-link:hover i {
+    transform: scale(1.1);
+  }
+  
+  /* Active link style */
+  .navbar-nav .nav-link.active {
+    background: rgba(255, 255, 255, 0.15);
+    color: white !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .navbar-nav .nav-link.active i {
+    color: white;
+  }
+  
+  /* Button hover effects */
+  .btn[href="/login"]:hover {
+    background: rgba(255, 255, 255, 0.2) !important;
+    border-color: rgba(255, 255, 255, 0.3) !important;
+    transform: translateY(-2px);
+  }
+  
+  .btn[href="/register"]:hover {
+    background: #f8f9ff !important;
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 15px 25px -5px rgba(0,0,0,0.3) !important;
+  }
+  
+  .btn[href="/register"]:hover i:last-child {
+    transform: translateX(5px);
+  }
+  
+  /* Pulsing effect on brand */
+  @keyframes softPulse {
+    0% { box-shadow: 0 0 0 0 rgba(255,255,255,0.4); }
+    70% { box-shadow: 0 0 0 10px rgba(255,255,255,0); }
+    100% { box-shadow: 0 0 0 0 rgba(255,255,255,0); }
+  }
+  
+  .navbar-brand .bg-white {
+    animation: softPulse 2s infinite;
+  }
+  
+  /* Smooth transitions */
+  .navbar-nav .nav-link,
+  .btn,
+  .navbar-brand {
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+  }
+  
+  /* Mobile adjustments */
+  @media (max-width: 991px) {
+    .navbar-nav .nav-link {
+      margin: 5px 0;
+    }
+    
+    .navbar-nav .nav-link::before {
+      display: none;
+    }
+    
+    .navbar-nav .nav-link:hover {
+      background: rgba(255,255,255,0.1);
+      padding-left: 20px !important;
+    }
+  }
+</style>
+
+<!-- Add Bootstrap Icons if not already included -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">

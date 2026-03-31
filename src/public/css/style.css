@@ -1,0 +1,144 @@
+:root {
+  --app-bg: #0b0f1a;
+  --card-bg: rgba(255, 255, 255, 0.04);
+}
+
+body.app-bg {
+  min-height: 100vh;
+  background: radial-gradient(circle at top right, #1a1f35, var(--app-bg));
+  color: #e7ecff;
+}
+
+.glass-card {
+  background: var(--card-bg);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  backdrop-filter: blur(8px);
+}
+
+.qr-img {
+  max-width: 220px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.chat-box {
+  height: 360px;
+  overflow-y: auto;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 12px;
+  background: rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.chat-message {
+  margin-bottom: 8px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.chat-row {
+  display: flex;
+  margin-bottom: 0;
+  align-items: flex-end;
+}
+
+.chat-row-self {
+  justify-content: flex-end;
+}
+
+.chat-row-other {
+  justify-content: flex-start;
+}
+
+.chat-row-system {
+  justify-content: center;
+}
+
+.chat-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 8px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 14px;
+}
+
+.chat-bubble {
+  max-width: 70%;
+  min-width: 90px;
+  padding: 9px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.chat-bubble-self {
+  background: rgba(39, 125, 255, 0.25);
+}
+
+.chat-bubble-other {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.chat-bubble-system {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.chat-meta {
+  font-size: 11px;
+  opacity: 0.8;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.chat-row-self .chat-meta {
+  text-align: right;
+}
+
+.chat-text {
+  word-break: break-word;
+  line-height: 1.35;
+}
+
+.chat-bubble-file {
+  min-width: 260px;
+}
+
+.chat-file-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.chat-file-name {
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.chat-file-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.chat-file-code {
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+.chat-file-download {
+  width: 32px;
+  min-width: 32px;
+  height: 28px;
+  line-height: 1;
+  padding: 0;
+}

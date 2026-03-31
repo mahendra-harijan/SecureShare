@@ -1,0 +1,51 @@
+<%- include('../partials/head') %>
+<%- include('../partials/navbar') %>
+<main class="container py-4">
+  <h2 class="mb-3">Rooms & Group Chat</h2>
+  <div class="row g-4">
+    <div class="col-lg-4">
+      <div class="card glass-card p-4 mb-3">
+        <h5>Create Room</h5>
+        <form id="createRoomForm" class="vstack gap-2">
+          <input class="form-control" name="name" placeholder="Team Room" required />
+          <button class="btn btn-primary" type="submit">Create</button>
+        </form>
+      </div>
+      <div class="card glass-card p-4 mb-3">
+        <h5>Add Friend to Team</h5>
+        <form id="inviteForm" class="vstack gap-2">
+          <select id="inviteRoomSelect" class="form-select" required>
+            <option value="">Select room</option>
+          </select>
+          <select id="inviteFriendSelect" class="form-select" required>
+            <option value="">Select friend</option>
+          </select>
+          <button class="btn btn-primary" type="submit">Send Join Request</button>
+        </form>
+      </div>
+      <div class="card glass-card p-4">
+        <h5>Your Rooms</h5>
+        <div id="roomList" class="vstack gap-2"></div>
+        <hr />
+        <h6>Pending Invites</h6>
+        <div id="pendingInvites" class="vstack gap-2"></div>
+      </div>
+    </div>
+    <div class="col-lg-8">
+      <div class="card glass-card p-4">
+        <h5 id="chatTitle">Select a room</h5>
+        <div id="chatMessages" class="chat-box mb-3"></div>
+        <form id="chatForm" class="input-group">
+          <input class="form-control" id="chatInput" placeholder="Type message..." />
+          <button class="btn btn-primary" type="submit">Send</button>
+        </form>
+        <form id="shareRoomFileForm" class="input-group mt-2">
+          <input class="form-control" id="roomFileInput" type="file" />
+          <button class="btn btn-outline-primary" type="submit">Share File Session</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</main>
+<script src="/static/js/rooms.js" defer></script>
+<%- include('../partials/footer') %>
